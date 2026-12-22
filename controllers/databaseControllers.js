@@ -37,7 +37,10 @@ const ENERGY_WATER_TABLES = {
   PDAM_Supplay: "cMT-C21B_PDAM_Supplay_data",
   PWG_Return:"cMT-C21B_PWG_Return_data",
   Mezzanine_lt1 : "cMT-C21B_Flow_Meter_Lt1_data",
-  Mezzanine_lt2 : "cMT-C21B_Flow_Meter_Lt2_data"
+  Mezzanine_lt2 : "cMT-C21B_Flow_Meter_Lt2_data",
+  SW_Lapi1 : "cMT-C21B_Flow_Meter_SW_Lapi1_data",
+  WWTP_Lapi1 : "cMT-C21B_Flow_Meter_WWTP_Lapi1_data",
+  PDAM_Lapi1 : "cMT-C21B_Flow_Meter_PDAM_Lapi1_data",
 
 };
 const ENERGY_WATER_PERIODS = ["hourly", "daily", "monthly"];
