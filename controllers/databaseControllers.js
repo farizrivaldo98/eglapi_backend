@@ -35,7 +35,7 @@ const ENERGY_WATER_TABLES = {
   trane2: "cMT-C21B_Trane2_data",
   SW_Supplay: "cMT-C21B_SW_Supplay_data",
   PDAM_Supplay: "cMT-C21B_PDAM_Supplay_data",
-  Domestic_Gd_Umum: "cMT-C21B_Flow_Meter_Domestic_Gd_Umum_data"
+  Domestic_Gd_Umum: "cMT-C21B_Flow_Meter_Domestic_Gd_Umum_data",
   PWG_Return:"cMT-C21B_PWG_Return_data",
   Mezzanine_lt1 : "cMT-C21B_Flow_Meter_Lt1_data",
   Mezzanine_lt2 : "cMT-C21B_Flow_Meter_Lt2_data",
